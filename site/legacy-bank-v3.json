@@ -1,0 +1,47 @@
+[
+  {
+    "id": "demo-1",
+    "source": "DEMO",
+    "sourceName": "Invented demo",
+    "number": 1,
+    "chapter": 6,
+    "prompt": "In the fictional parcel service, a robot carries 17 red parcels and 24 blue parcels. How many parcels does it carry?",
+    "options": [
+      "41",
+      "40",
+      "42",
+      "39"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Seventeen plus twenty-four is forty-one.",
+    "note": "",
+    "type": "single",
+    "file": "demo",
+    "page": 1
+  },
+  {
+    "id": "demo-2",
+    "source": "DEMO",
+    "sourceName": "Invented demo",
+    "number": 2,
+    "chapter": 7,
+    "prompt": "A fictional box holds six tokens and contains four. Select every true statement about the box.",
+    "options": [
+      "Two spaces remain.",
+      "Adding three tokens exceeds its capacity.",
+      "Four spaces remain.",
+      "Seven tokens fit within the stated capacity."
+    ],
+    "correct": [
+      "A",
+      "B"
+    ],
+    "explanation": "Six minus four leaves two. Four plus three would make seven, exceeding six.",
+    "note": "",
+    "type": "multi",
+    "file": "demo",
+    "page": 1
+  }
+]

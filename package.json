@@ -1,0 +1,8 @@
+{
+  "name": "ica2-linear-algebra-mastery",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/demo.mjs"
+  }
+}
